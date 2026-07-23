@@ -17,7 +17,7 @@ Terminal:
 ```
 pip install mediapipe==0.10.14 opencv-python numpy
 ```
-- If using python 3.13
+- If using python 3.13:
 Terminal:
 ```
 py -3.12 -m venv venv312
